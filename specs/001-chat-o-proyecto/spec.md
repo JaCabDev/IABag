@@ -1,5 +1,5 @@
 # Spec 001 — ¿Chat o proyecto?
-Estado: aprobada
+Estado: implementada
 
 ## Contexto y objetivo
 Quien no conoce bien la IA suele usar un chat para todo y repite lo mismo cada vez.

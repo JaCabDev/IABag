@@ -1,0 +1,122 @@
+/* Estilos de IABag. Pensados primero para móvil (375 px) y para usar con teclado. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.5;
+  color: #1a1a1a;
+  background: #f6f6f3;
+}
+
+.app {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+.app__title {
+  margin: 0 0 1.5rem;
+  font-size: 1.5rem;
+}
+
+/* Textos */
+
+.screen__progress {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.screen__heading {
+  margin: 0.25rem 0 0.5rem;
+  font-size: 1.375rem;
+  line-height: 1.3;
+}
+
+.screen__hint {
+  margin: 0 0 1.5rem;
+  color: #444;
+}
+
+.screen__reason {
+  margin: 0 0 1rem;
+}
+
+.screen__reason p {
+  margin: 0 0 0.25rem;
+}
+
+.screen__step {
+  margin: 0 0 1rem;
+  font-weight: 600;
+}
+
+.screen__warning {
+  margin: 0 0 1.5rem;
+  padding: 0.75rem 1rem;
+  border-left: 4px solid #b45309;
+  background: #fff7e6;
+}
+
+/* El foco que pone el programa en los títulos no necesita marco: no se pulsan. */
+.screen__heading:focus {
+  outline: none;
+}
+
+/* Botones: grandes para tocarlos con el dedo, uno debajo de otro en el móvil. */
+
+.screen__answers,
+.screen__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.screen__actions {
+  margin-top: 1.5rem;
+}
+
+.button {
+  min-height: 3rem;
+  padding: 0.75rem 1rem;
+  border: 2px solid #1d4ed8;
+  border-radius: 0.5rem;
+  font: inherit;
+  color: #fff;
+  background: #1d4ed8;
+  cursor: pointer;
+}
+
+.button--secondary {
+  color: #1d4ed8;
+  background: #fff;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* Siempre se ve qué botón está seleccionado con el teclado (requisito no funcional). */
+.button:focus-visible {
+  outline: 3px solid #111;
+  outline-offset: 3px;
+}
+
+/* En pantallas anchas, las respuestas caben en una fila. */
+@media (min-width: 40rem) {
+  .screen__answers {
+    flex-direction: row;
+  }
+
+  .screen__answers .button {
+    flex: 1;
+  }
+}
