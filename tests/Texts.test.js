@@ -8,7 +8,7 @@ test("hay 4 preguntas con el texto literal de la spec (RF-1)", () => {
   assert.deepEqual(Texts.questions, [
     "¿Vas a volver a este tema otro día?",
     "¿Vas a usar los mismos documentos o datos varias veces?",
-    "¿Quieres que la IA te responda siempre de una forma concreta?",
+    "¿La IA necesita saber cosas de ti para ayudarte?",
     "¿Tiene varias partes o pasos?",
   ]);
 });
@@ -34,7 +34,7 @@ test("motivos literales, en orden de P1 a P4 (RF-6)", () => {
   assert.deepEqual(Texts.reasonProject, [
     "Vas a volver a este tema.",
     "Vas a reutilizar los mismos documentos.",
-    "Quieres respuestas siempre con el mismo estilo.",
+    "La IA necesita saber cosas de ti para ayudarte bien.",
     "Tiene varias partes.",
   ]);
   assert.equal(Texts.reasonChatNone, "Parece algo que se resuelve de una vez.");

@@ -23,8 +23,9 @@ test("«No lo sé» cuenta como «No» (RF-5)", () => {
 const specCases = [
   ["Traducir un correo", ["no", "no", "no", "no"], "chat"],
   ["Factura de hoy", ["no", "no", "no", "no"], "chat"],
-  ["Tareas de casa cada semana", ["yes", "yes", "no", "yes"], "project"],
-  ["Viaje de dos meses", ["yes", "yes", "no", "yes"], "project"],
+  ["Tareas de casa cada semana", ["yes", "yes", "yes", "yes"], "project"],
+  ["Viaje de dos meses", ["yes", "yes", "yes", "yes"], "project"],
+  ["Un consejo puntual sobre tu caso", ["no", "no", "yes", "no"], "chat"],
   ["Un solo «Sí»", ["yes", "no", "no", "no"], "chat"],
   ["Límite", ["yes", "yes", "unknown", "unknown"], "project"],
   ["Todo «No lo sé»", ["unknown", "unknown", "unknown", "unknown"], "chat"],

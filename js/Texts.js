@@ -8,7 +8,7 @@ class Texts {
   static questions = Object.freeze([
     "¿Vas a volver a este tema otro día?",
     "¿Vas a usar los mismos documentos o datos varias veces?",
-    "¿Quieres que la IA te responda siempre de una forma concreta?",
+    "¿La IA necesita saber cosas de ti para ayudarte?",
     "¿Tiene varias partes o pasos?",
   ]);
 
@@ -34,7 +34,7 @@ class Texts {
   static reasonProject = Object.freeze([
     "Vas a volver a este tema.",
     "Vas a reutilizar los mismos documentos.",
-    "Quieres respuestas siempre con el mismo estilo.",
+    "La IA necesita saber cosas de ti para ayudarte bien.",
     "Tiene varias partes.",
   ]);
 

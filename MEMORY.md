@@ -3,8 +3,8 @@
 Memoria del proyecto entre sesiones. Máximo 50 líneas: resume o elimina lo que ya no aporte.
 
 ## Estado actual
-- Hechos: AGENTS.md y constitución. README.md no existe (ni en Git), aunque se creía hecho.
-- Spec 001 implementada (RF-1 a RF-12): T1–T9 hechas, 34 tests en verde.
+- Hechos: AGENTS.md, constitución y README.md (estado: primera parte usable).
+- Spec 001 implementada (RF-1 a RF-12), en rama `fix&spec02`: P3 cambiada a «¿La IA necesita saber cosas de ti para ayudarte?», con su motivo y 8 casos de prueba; 35 tests en verde.
 
 ## Decisiones (y por qué)
 - Sirve para cualquier IA: porque ha de ser para cualquier persona.
@@ -19,10 +19,10 @@ Memoria del proyecto entre sesiones. Máximo 50 líneas: resume o elimina lo que
 ## Aprendizajes y errores a evitar
 - Dependencias entre clases: campo `static #` con `require` en Node o la global en el navegador; nunca `const` de nivel superior (en scripts clásicos chocan entre archivos).
 - La pantalla se puede probar con Chrome sin ventana y su protocolo de depuración desde un script temporal en la carpeta Temp de opencode, nunca dentro del proyecto.
+- El usuario cambia de rama entre tareas: comprobar `git status` y rama antes de editar.
 - El shell es bash: usar `tail`, no `Select-Object`.
 - Leer MEMORY.md al empezar cada sesión, como pide AGENTS.md (se olvidó una vez).
 
 ## Próximos pasos
-1. Decidir sobre README.md (no existe).
-2. Spec 002: si su IA permite proyectos y ayudar a prepararlo.
-3. Más adelante: convertir PDF y Excel a texto. Las fotos, después.
+1. Spec 002: si su IA permite proyectos y ayudar a prepararlo.
+2. Más adelante: convertir PDF y Excel a texto. Las fotos, después.

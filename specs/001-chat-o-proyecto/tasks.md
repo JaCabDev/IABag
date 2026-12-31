@@ -9,7 +9,7 @@ Basadas en: spec 001 y plan 001 (aprobados). Una tarea cada vez; al acabar cada 
 
 - [x] **T2. Recomendación** — `js/Recommender.js` y `tests/Recommender.test.js` (20 min)
   RF: RF-3, RF-4, RF-5
-  Hecho cuando: `node --test` en verde con 0, 1, 2, 3 y 4 «Sí» y los 7 casos de prueba de la spec dando el resultado indicado.
+  Hecho cuando: `node --test` en verde con 0, 1, 2, 3 y 4 «Sí» y los 8 casos de prueba de la spec dando el resultado indicado.
 
 - [x] **T3. Resultado** — `js/ResultBuilder.js` y `tests/ResultBuilder.test.js` (30 min)
   RF: RF-6
@@ -41,4 +41,4 @@ Basadas en: spec 001 y plan 001 (aprobados). Una tarea cada vez; al acabar cada 
 
 - [x] **T9. Comprobación a mano** — sin código nuevo (20 min)
   RF: RF-9, RF-12, RNF foco, teclado y 375 px; casos límite
-  Hecho cuando: en el navegador, a 375 px y con solo el teclado, se recorre todo sin problemas; no hay `input` ni `textarea` (RF-9) ni uso de localStorage o sessionStorage (RF-11); una doble pulsación rápida no salta preguntas (RF-12); el foco pasa al texto en cada pantalla; recargar vuelve a P1; los 7 casos de prueba dan el resultado indicado; `node --test` en verde.
+  Hecho cuando: en el navegador, a 375 px y con solo el teclado, se recorre todo sin problemas; no hay `input` ni `textarea` (RF-9) ni uso de localStorage o sessionStorage (RF-11); una doble pulsación rápida no salta preguntas (RF-12); el foco pasa al texto en cada pantalla; recargar vuelve a P1; los 8 casos de prueba dan el resultado indicado; `node --test` en verde.

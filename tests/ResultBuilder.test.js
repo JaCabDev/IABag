@@ -44,7 +44,7 @@ test("motivo de proyecto: una frase por cada «Sí», en orden de P1 a P4", () =
     "Tiene varias partes.",
   ]);
   assert.deepEqual(ResultBuilder.build(["no", "unknown", "yes", "yes"]).reason, [
-    "Quieres respuestas siempre con el mismo estilo.",
+    "La IA necesita saber cosas de ti para ayudarte bien.",
     "Tiene varias partes.",
   ]);
   assert.equal(ResultBuilder.build(["yes", "yes", "yes", "yes"]).reason.length, 4);

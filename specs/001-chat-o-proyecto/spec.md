@@ -13,7 +13,7 @@ Personas sin conocimientos técnicos, usen la IA que usen.
 - Proyecto: espacio al que se vuelve, con las mismas instrucciones y documentos.
 - P1: ¿Vas a volver a este tema otro día?
 - P2: ¿Vas a usar los mismos documentos o datos varias veces?
-- P3: ¿Quieres que la IA te responda siempre de una forma concreta?
+- P3: ¿La IA necesita saber cosas de ti para ayudarte?
 - P4: ¿Tiene varias partes o pasos?
 
 ## Requisitos funcionales
@@ -36,7 +36,7 @@ Personas sin conocimientos técnicos, usen la IA que usen.
 - Motivo, proyecto (una frase por cada «Sí», en orden de P1 a P4, una por línea):
   - P1: «Vas a volver a este tema.»
   - P2: «Vas a reutilizar los mismos documentos.»
-  - P3: «Quieres respuestas siempre con el mismo estilo.»
+  - P3: «La IA necesita saber cosas de ti para ayudarte bien.»
   - P4: «Tiene varias partes.»
 - Motivo, chat sin ningún «Sí»: «Parece algo que se resuelve de una vez.»
 - Motivo, chat con un «Sí»: «Solo una de tus respuestas apunta a un proyecto, así que un chat es suficiente.»
@@ -47,8 +47,9 @@ Personas sin conocimientos técnicos, usen la IA que usen.
 ## Casos de prueba (P1, P2, P3, P4)
 - Traducir un correo: No, No, No, No → chat
 - Factura de hoy: No, No, No, No → chat
-- Tareas de casa cada semana: Sí, Sí, No, Sí → proyecto
-- Viaje de dos meses: Sí, Sí, No, Sí → proyecto
+- Tareas de casa cada semana: Sí, Sí, Sí, Sí → proyecto
+- Viaje de dos meses: Sí, Sí, Sí, Sí → proyecto
+- Un consejo puntual sobre tu caso: No, No, Sí, No → chat
 - Un solo «Sí»: Sí, No, No, No → chat
 - Límite: Sí, Sí, No lo sé, No lo sé → proyecto
 - Todo «No lo sé» → chat

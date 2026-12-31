@@ -23,7 +23,7 @@ Basado en: spec 001 (aprobada), `docs/constitution.md`, `AGENTS.md` y `MEMORY.md
 ## Textos (literales de la spec)
 - P1: «¿Vas a volver a este tema otro día?»
 - P2: «¿Vas a usar los mismos documentos o datos varias veces?»
-- P3: «¿Quieres que la IA te responda siempre de una forma concreta?»
+- P3: «¿La IA necesita saber cosas de ti para ayudarte?»
 - P4: «¿Tiene varias partes o pasos?»
 - Botones: «Sí», «No», «No lo sé», «Atrás», «Empezar de nuevo».
 - En cada pregunta: «Pregunta N de 4» y «Piensa en lo que quieres hacer con la IA».
@@ -32,7 +32,7 @@ Basado en: spec 001 (aprobada), `docs/constitution.md`, `AGENTS.md` y `MEMORY.md
 - Motivo, proyecto (una frase por cada «Sí», en orden de P1 a P4, una por línea):
   - P1: «Vas a volver a este tema.»
   - P2: «Vas a reutilizar los mismos documentos.»
-  - P3: «Quieres respuestas siempre con el mismo estilo.»
+  - P3: «La IA necesita saber cosas de ti para ayudarte bien.»
   - P4: «Tiene varias partes.»
 - Motivo, chat sin ningún «Sí»: «Parece algo que se resuelve de una vez.»
 - Motivo, chat con un «Sí»: «Solo una de tus respuestas apunta a un proyecto, así que un chat es suficiente.»
