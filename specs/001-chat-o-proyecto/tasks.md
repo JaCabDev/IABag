@@ -11,7 +11,7 @@ Basadas en: spec 001 y plan 001 (aprobados). Una tarea cada vez; al acabar cada 
   RF: RF-3, RF-4, RF-5
   Hecho cuando: `node --test` en verde con 0, 1, 2, 3 y 4 «Sí» y los 7 casos de prueba de la spec dando el resultado indicado.
 
-- [ ] **T3. Resultado** — `js/ResultBuilder.js` y `tests/ResultBuilder.test.js` (30 min)
+- [x] **T3. Resultado** — `js/ResultBuilder.js` y `tests/ResultBuilder.test.js` (30 min)
   RF: RF-6
   Hecho cuando: `node --test` en verde; para chat y proyecto devuelve la recomendación, el primer paso y el aviso literales; el motivo del proyecto trae una frase por cada «Sí» en orden de P1 a P4; el de chat, la frase de 0 o de 1 «Sí».
 
